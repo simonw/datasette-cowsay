@@ -5,7 +5,7 @@ Datasette plugin adding `/-/cowsay?text=hello`.
 ## Installation
 
 ```bash
-datasette install datasette-cowsay
+datasette install https://github.com/simonw/datasette-cluster-map/archive/refs/heads/main.zip
 ```
 
 ## Usage
